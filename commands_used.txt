@@ -1,0 +1,7 @@
+ifconfig
+
+ping 192.168.108.130
+
+sudo nmap -sS -sV -O 192.168.108.130
+
+wireshark
